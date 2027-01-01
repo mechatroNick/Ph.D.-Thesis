@@ -109,7 +109,8 @@ latexmk -c dissertation_main.tex
 │   ├── chap5/images_concept/ Renders of the design concept
 │   └── chap5/images_exp/     Tissue injection photographs
 ├── appA/                     Appendix A and its figures
-└── images/                   University crest for the title page
+├── images/                   University crest for the title page
+└── LICENSES/                 GPL-3.0 text, covering um.cls only
 ```
 
 ## Publications
@@ -135,7 +136,7 @@ The thesis work was reported in five peer-reviewed papers, all by N. N. L. Do, A
 
 ## Credits and licensing
 
-The document class, `um.cls`, is adapted from the [University of Malta dissertation template](https://github.com/jp-um/university_of_malta_LaTeX_dissertation_template) by Dr Jean-Paul Ebejer, which is licensed under GPL-3.0.
+The document class, `um.cls`, is adapted from the [University of Malta dissertation template](https://github.com/jp-um/university_of_malta_LaTeX_dissertation_template) by Dr Jean-Paul Ebejer and is licensed under [GPL-3.0](LICENSES/GPL-3.0.txt). That licence covers `um.cls` only.
 
 No licence has been specified for the thesis text and figures. Please contact the author before reusing them. Some Chapter 2 figures come from other publications, as noted in their captions, and remain subject to their original rights.
 
