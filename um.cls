@@ -13,7 +13,8 @@
 %% ****************************************************
 %%
 %% Modified in 2019 and 2027 by Nick Ngoc Linh Do for a Ph.D. thesis at the University of Auckland.
-%% Original: https://github.com/jp-um/university_of_malta_LaTeX_dissertation_template (GPL-3.0)
+%% Original: https://github.com/jp-um/university_of_malta_LaTeX_dissertation_template
+%% Licensed under GPL-3.0, see LICENSES/GPL-3.0.txt. This licence covers um.cls only.
 
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesClass{um}[2018/05/01-2019/03/25 v1.2.1 University of Malta, Dissertation/FYP/Thesis Template]
